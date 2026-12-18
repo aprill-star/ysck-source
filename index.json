@@ -1,0 +1,18 @@
+{
+  "name": "淫涩仓库 第三方站点",
+  "apiVersion": 2,
+  "sources": [
+    {
+      "key": "ysck",
+      "name": "淫涩仓库",
+      "version": "0.1.0",
+      "minAppVersion": "0.15.6",
+      "type": "video",
+      "category": "adult",
+      "description": "淫涩仓库 · 精品成人视频，支持最新、热门、分类与搜索",
+      "file": "ysck.js",
+      "apiVersion": 2,
+      "sha256": "13dfdb8de7edc6c432e7824fdb23779ee61f19aa94b9f3b934c483ac516fe2d5"
+    }
+  ]
+}
