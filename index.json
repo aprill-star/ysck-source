@@ -1,7 +1,19 @@
 {
-  "name": "淫涩仓库 第三方站点",
+  "name": "HentaiPark 第三方站点（自建）",
   "apiVersion": 2,
   "sources": [
+    {
+      "key": "shionlib",
+      "name": "Shionlib",
+      "version": "0.1.0",
+      "minAppVersion": "0.15.6",
+      "type": "game",
+      "category": "game",
+      "description": "书音的图书馆 · Galgame 资源库，支持资源更新、热门、搜索与资源列表；下载需在原站完成验证",
+      "file": "shionlib.js",
+      "apiVersion": 2,
+      "sha256": "ca4cc2d01b1b5ffd369b005988a075b586d47e3e62005a189746a28786917608"
+    },
     {
       "key": "ysck",
       "name": "淫涩仓库",
