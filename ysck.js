@@ -10,21 +10,25 @@
   Park.register({
     key: 'ysck',
     name: '淫涩仓库',
-    version: '0.1.0',
+    version: '0.2.0',
     minAppVersion: '0.15.6',
     type: 'video',
     category: 'adult',
     language: 'zh',
     color: '#C62828',
     homepage: 'https://rny.ysck8.pics/cn/home/web/',
-    description: '淫涩仓库 · 精品成人视频，支持最新、热门、分类与搜索',
+    description: '淫涩仓库 · 精品成人视频，支持最新、日/周/月/年排行榜、分类与搜索',
     domains: ['rny.ysck8.pics', 'agr.ysck6.casa'],
     network: {mode: 'native', origin: BASE, vpnHint: true},
     imageHeaders: {Referer: BASE + '/'},
     defaultFeed: 'latest',
     feeds: [
       {key: 'latest', label: '最新更新'},
-      {key: 'hot', label: '热门'},
+      {key: 'hot', label: '总排行榜'},
+      {key: 'hot_day', label: '日排行榜'},
+      {key: 'hot_week', label: '周排行榜'},
+      {key: 'hot_month', label: '月排行榜'},
+      {key: 'hot_year', label: '年排行榜'},
       {key: 'type20', label: '亚洲情色'},
       {key: 'type21', label: '制服师生'},
       {key: 'type22', label: '卡通动漫'},
@@ -98,6 +102,11 @@
     feedUrl(key, page) {
       if (key === 'latest') return this.BASE + '/index.php/label/new/page/' + page + '.html';
       if (key === 'hot') return this.BASE + '/index.php/label/hot/page/' + page + '.html';
+      if (key === 'hot_day') return this.BASE + '/index.php/label/hot_day/page/' + page + '.html';
+      if (key === 'hot_week') return this.BASE + '/index.php/label/hot_week/page/' + page + '.html';
+      if (key === 'hot_month') return this.BASE + '/index.php/label/hot_month/page/' + page + '.html';
+      // 站点未提供年榜标签（hot_year 返回“非法请求”），年度榜沿用站点总排行榜。
+      if (key === 'hot_year') return this.BASE + '/index.php/label/hot/page/' + page + '.html';
       const m = /^type(\d+)$/.exec(String(key || ''));
       if (m) return this.BASE + '/index.php/vod/type/id/' + m[1] + '/page/' + page + '.html';
       throw Park.error('CONFIG', '未知列表');

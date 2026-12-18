@@ -15,9 +15,10 @@
 
 | key | 名称 | 类型 | 能力 |
 | --- | --- | --- | --- |
-| `ysck` | 淫涩仓库 | video / adult | 最新、热门、11 个分区、搜索、详情、HLS 播放 |
+| `ysck` | 淫涩仓库 | video / adult | 最新、总榜与日/周/月/年排行榜、11 个分区、搜索、详情、HLS 播放 |
 | `shionlib` | Shionlib | game / game | 资源更新、热门、最新发售、搜索、详情、资源列表（下载跳原站完成验证） |
 | `moduzy` | 魔都资源网 | video / hentai | 里番动漫等分类、最新更新、搜索、详情、HLS 播放（mdzyapi 公开 API） |
+| `po18` | PO18全本 | novel / novel | 最新、全本、日/周/月/总点击榜、16 个分类、搜索、书籍详情、按章正文阅读 |
 
 ## 更新流程
 
@@ -69,3 +70,14 @@ API = https://www.mdzyapi.com/api.php/provide/vod/
 
 原站下载链接需要先通过浏览器里的 Cap 人机验证（hashwx + instrumentation），插件不在后台绕过验证：
 `gameResources` 只列出资源和文件，`resolveGameResource` 返回原站作品页，由用户在浏览器中自行完成验证并下载。
+
+**po18（PO18全本）**
+
+站点 `https://www.po18m.com`，Jieqi 小说站：
+
+- 列表：`/sort/0/<page>.html`（最新）、`/quanben/<page>.html`（全本）、分类 `/sort/<1-16>/<page>.html`
+- 排行榜：`/top/dayvisit|weekvisit|monthvisit|allvisit/<page>.html`
+- 搜索：POST `/modules/article/search.php`（`searchkey`、`action=login`、`searchtype=all`）；精确书名会 302 到详情页，插件按详情页返回单条结果。站点用 `jieqiVisitTime` Cookie 限制搜索频率，插件在搜索前会清掉旧 Cookie
+- 详情：`/book/<id>/`，章节取 `#list-chapterAll` 的 `dd` 列表
+- 正文：`/read/<bookId>/<chapterId>.html`，自动拼接 `_2.html`、`_3.html` 等分页
+- 封面：`https://img.po18m.com/image/<id÷1000取整>/<id>/<id>s.jpg`

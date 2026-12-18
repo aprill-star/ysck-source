@@ -15,6 +15,18 @@
       "sha256": "3e76dd08fdb175bcb29faea9d8772b478bd3a66781daa708e6a62e5612e1f0e3"
     },
     {
+      "key": "po18",
+      "name": "PO18全本",
+      "version": "0.1.0",
+      "minAppVersion": "0.15.6",
+      "type": "novel",
+      "category": "novel",
+      "description": "PO18全本 · 成人小说，支持最新、全本、日/周/月/总点击榜、分类、搜索与按章阅读",
+      "file": "po18.js",
+      "apiVersion": 2,
+      "sha256": "c49518ef29fc3680bcfdebe556d946ad9e4bd1c9330ce68f79875be5ac1edf87"
+    },
+    {
       "key": "shionlib",
       "name": "Shionlib",
       "version": "0.1.0",
@@ -29,14 +41,14 @@
     {
       "key": "ysck",
       "name": "淫涩仓库",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "minAppVersion": "0.15.6",
       "type": "video",
       "category": "adult",
-      "description": "淫涩仓库 · 精品成人视频，支持最新、热门、分类与搜索",
+      "description": "淫涩仓库 · 精品成人视频，支持最新、日/周/月/年排行榜、分类与搜索",
       "file": "ysck.js",
       "apiVersion": 2,
-      "sha256": "13dfdb8de7edc6c432e7824fdb23779ee61f19aa94b9f3b934c483ac516fe2d5"
+      "sha256": "1717baddaa3ccd2c94f1dbf1c1c9aef9a497eeb1cdbb72cb7a74c11b46526ea6"
     }
   ]
 }
