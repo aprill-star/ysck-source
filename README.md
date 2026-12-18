@@ -8,8 +8,8 @@
 
 | 方式 | 地址 |
 | --- | --- |
-| GitHub Raw | `https://raw.githubusercontent.com/<账号>/<仓库>/main/index.json` |
-| jsDelivr | `https://cdn.jsdelivr.net/gh/<账号>/<仓库>@main/index.json` |
+| GitHub Raw | `https://raw.githubusercontent.com/aprill-star/ysck-source/main/index.json` |
+| jsDelivr | `https://cdn.jsdelivr.net/gh/aprill-star/ysck-source@main/index.json` |
 
 ## 站点
 
@@ -28,7 +28,7 @@ PARK_APP=/path/to/Hentai-Park node tools/verify.mjs --live
 # 4. 推送
 git add -A && git commit -m "update ysck" && git push
 # 5. 清 jsDelivr 缓存（把 REPO 换成 账号/仓库）
-bash tools/purge-cdn.sh <账号>/<仓库>
+bash tools/purge-cdn.sh aprill-star/ysck-source
 ```
 
 ## 站点域名
