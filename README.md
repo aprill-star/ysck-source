@@ -17,6 +17,7 @@
 | --- | --- | --- | --- |
 | `ysck` | 淫涩仓库 | video / adult | 最新、热门、11 个分区、搜索、详情、HLS 播放 |
 | `shionlib` | Shionlib | game / game | 资源更新、热门、最新发售、搜索、详情、资源列表（下载跳原站完成验证） |
+| `moduzy` | 魔都资源网 | video / hentai | 里番动漫等分类、最新更新、搜索、详情、HLS 播放（mdzyapi 公开 API） |
 
 ## 更新流程
 
@@ -43,6 +44,19 @@ BASE = https://agr.ysck6.casa/cn/home/web
 ```
 
 站点换域名时改 `ysck.js` 顶部的 `BASE`、`domains` 与 `homepage`。
+
+**moduzy（魔都资源网）**
+
+站点页面由 `_guard` 滑块验证保护，插件改用同站公开采集 API：
+
+```
+API = https://www.mdzyapi.com/api.php/provide/vod/
+```
+
+- 列表：`?ac=videolist&t=<type_id>&pg=<page>`（`/list6/` 对应 `t=6` 里番动漫）
+- 搜索：`?ac=videolist&wd=<关键词>&pg=<page>`
+- 详情：`?ac=videolist&ids=<vod_id>`
+- 播放：解析 `vod_play_url` 的 `第01集$https://.../index.m3u8`，返回 HLS
 
 **shionlib（书音的图书馆）**
 

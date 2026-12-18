@@ -3,6 +3,18 @@
   "apiVersion": 2,
   "sources": [
     {
+      "key": "moduzy",
+      "name": "魔都资源网",
+      "version": "0.1.0",
+      "minAppVersion": "0.15.6",
+      "type": "video",
+      "category": "hentai",
+      "description": "魔都资源网 · 里番动漫与动漫影视资源；数据来自公开采集 API",
+      "file": "moduzy.js",
+      "apiVersion": 2,
+      "sha256": "3e76dd08fdb175bcb29faea9d8772b478bd3a66781daa708e6a62e5612e1f0e3"
+    },
+    {
       "key": "shionlib",
       "name": "Shionlib",
       "version": "0.1.0",
